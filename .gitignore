@@ -1,0 +1,58 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models and generated artifacts
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.ckpt
+results/
+results_*/
+outputs/*
+!outputs/README.md
+experiments/*/
+!experiments/README.md
+offline_packages/
+*.zip
+*.log
+*.inspect.ndjson
+~$*.pptx
+
+# Local market data
+data/*.csv
+data/*.csv.gz
+data/*.pkl
+data/*.parquet
+data/*.metadata.json
+data/rqdata/
+data/minute_ddb_cache/
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+data/external/*
+!data/external/README.md
+**/ram_snapshot/
+!data/README.md
+
+# Environment and IDE
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Temporary files
+tmp/
+
+# Local private documentation archives
+docs/archive/private/

@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+-r requirements/dev.txt
+
+# RQAlphaPlus 是授权软件，需要通过米筐授权渠道独立安装。
+# 配置方法见 docs/guides/backtest/rqalpha_plus_setup.md。

@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+-r base.txt
+
+torch>=2.2
+lightgbm>=4.3,<5
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
